@@ -6,7 +6,7 @@
 
 ## TL;DR
 
-Sending deauthentication frames against networks you do not own — or do not have **explicit written permission** to test is **illegal in most jurisdictions**. This tool exists for security research. Use it accordingly.
+Sending deauthentication frames against networks you do not own or do not have **explicit written permission** to test is **illegal in most jurisdictions**. This tool exists for security research. Use it accordingly.
 
 ---
 
