@@ -60,7 +60,7 @@ You **cannot** lawfully use this tool to:
 If you discover a real vulnerability while testing your own equipment:
 
 1. **Document** the issue with technical detail and proof-of-concept.
-2. **Contact the vendor** through their security/PSIRT channel — most major vendors have one.
+2. **Contact the vendor** through their security/PSIRT channel most major vendors have one.
 3. **Allow reasonable time** for a fix (usually 90 days) before public disclosure.
 4. **Coordinate with the vendor** on disclosure timing.
 
