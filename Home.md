@@ -10,6 +10,14 @@ A terminal-based dual-band WiFi deauther for the **Realtek RTL8720DN (BW16)** mo
 ---
 
 ## 📖 Pages
+[CLI-Reference.md](https://github.com/user-attachments/files/27454098/CLI-Reference.md)
+[FAQ.md](https://github.com/user-attachments/files/27454100/FAQ.md)
+[Getting-Started.md](https://github.com/user-attachments/files/27454103/Getting-Started.md)
+[Hardware.md](https://github.com/user-attachments/files/27454104/Hardware.md)
+[Home.md](https://github.com/user-attachments/files/27454105/Home.md)
+[Legal-and-Ethics.md](https://github.com/user-attachments/files/27454106/Legal-and-Ethics.md)
+[Troubleshooting.md](https://github.com/user-attachments/files/27454107/Troubleshooting.md)
+[Use-Cases.md](https://github.com/user-attachments/files/27454109/Use-Cases.md)
 
 | Page | Description |
 |------|-------------|
