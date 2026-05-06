@@ -6,7 +6,7 @@ Quick answers to common questions.
 
 ### Why doesn't deauth work on my iPhone / new laptop?
 
-They support **802.11w (Protected Management Frames / PMF)**. When the AP also supports PMF, the deauth frame is cryptographically signed — unsigned deauths are silently dropped. There's no firmware-side fix. PMF is the actual answer to deauth attacks.
+They support **802.11w (Protected Management Frames / PMF)**. When the AP also supports PMF, the deauth frame is cryptographically signed, unsigned deauths are silently dropped. There's no firmware-side fix. PMF is the actual answer to deauth attacks.
 
 ---
 
